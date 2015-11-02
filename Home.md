@@ -22,6 +22,41 @@ AngularJS incluye un par de bloques de construncción que debemos entender prime
 |Servicios|Son Los objetos que le permiten organizar y compartir código en una aplicación angularjs|
 |Filters|Transformar los datos del modelo a una representación adecuada en la vista|
 |Transform|los datos del modelo a una representación adecuada en la vista|
-|Directives|Componentes web reutilizables que indican al compilador angularjs HTML cómo hacer
-ellos y cómo se comportan los componentes. Puede ayudar a enriquecer los elementos HTML existentes o crear los suyos propios personalizados|
+|Directives|Componentes web reutilizables que indican al compilador HTML-angularjs  cómo *rendelearlos* y cómo se comportaran dichos componentes. Puede ayudar a enriquecer los elementos HTML existentes o crear los tuyos propios personalizados|
 |Routing|Un módulo que asigna las direcciones URL de estados de aplicación / maneja la conmutación del estado y vista|
+|Inyección de dependencia|Patrón de diseño que se ocupa de cómo inyectar las dependencias de un objeto dependiente. Angularjs utiliza este patrón y le permite inyectar las dependencias de una manera declarativa|
+
+El siguiente diagrama muestra cómo estos bloques de construcción trabajan juntos para construir el ecosistema angularjs:
+
+![](http://snag.gy/7wW2V.jpg)
+
+Vamos a explorar cómo algunas de estas partes se relacionan con el patrón de diseño MVC:
+
+![](http://snag.gy/W1Go0.jpg)
+
+
+###El modelo
+
+El modelo es la estructura de datos que contiene algunos datos de negocio. Por lo general residirá desde el lado del servidor utilizando una API REST o de un servicio. El modelo se expone a los angularjs vista usando el objeto $scope.
+
+###La vista
+
+La vista es la parte HTML que presenta la estructura de datos y permite a las interacciones del usuario. La vista se une a un modelo mediante el objeto $scope. Se puede llamar a funciones del controlador a través del objeto $scope también. Se utiliza filtros para transformar los datos del modelo a una representación apropiada. También utiliza directivas como componentes web reutilizables y para la manipulación DOM.
+
+###El controlador
+
+El controlador realiza toda la lógica de negocio y organiza operaciones. Es responsable de la inicialización de los $scope, puede interactuar con los servicios angularjs, y expone las funciones de la vista con el objeto $scope. El controlador también es responsable de actualizar el modelo basado en vista de las interacciones del usuario.
+
+###Configuracion del Ambiente
+
+Lo primero que tendrá que hacer es configurar el entorno.
+
+Angularjs se pueden descargar desde www.angularjs.org e incluidos en nuestra página web o que se pueden incluir directamente desde el Content Delivery Network Google (CDN):
+
+```javascript
+<script src=”https://ajax.googleapis.com/ajax/libs/angularjs/1.2.9/angular.min.js”></script>
+```
+
+Otra opción es instalar angularjs utilizanado el gestor de paquetes favorito y luego incluir la linea de inclusion. Por ejemplo, puede utilizar Bower instalar angularjs utilizando la siguiente sintaxis:
+
+```

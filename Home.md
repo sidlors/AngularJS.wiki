@@ -16,7 +16,7 @@ AngularJS incluye un par de bloques de construcción que debemos entender primer
 |---|---|
 |Modules|Contenedores lógicos para diferentes partes de objetos angularjs|
 |Controllers|A funciones constructoras que se utilizan para mantener ámbitos y exponer los comportamientos que las vistas pueden utilizar|
-|scopes|Objects that reference the application model|
+|scopes|Los objetos que hacen referencia al modelo de aplicación|
 |Views|HTML que presenta los modelos e interactúa con el usuario|
 |Templates|HTML que contiene elementos angularjs específicas y atributos,
 |Servicios|Son Los objetos que le permiten organizar y compartir código en una aplicación angularjs|

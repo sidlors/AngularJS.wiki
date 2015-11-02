@@ -2,14 +2,14 @@
 
 Angularjs es un MVW muy popular (Modelo/Vista/*Lo que quieras*) un framework mantenido por Google. Angularjs permite web desarrolladores para imponer estructuras MVC en su lado del cliente código y para crear aplicaciones web dinámicas con mayor facilidad.
 
-Angularjs introduce arquitectura basada en componentes. También incluye una variedad de convenios que los desarrolladores deberían conocer y utilizar, que se presentará en este refcard. Angularjs incluye una amplia gama de características que ayudan a construir Aplicaciones sola página (ZEPA) más rápido y se considera una "Ventanilla única" para la creación de las ZPE. Otro buen aspecto de Angularjs es que fue escrito con la capacidad de prueba en mente.
+Angularjs induce a una arquitectura basada en componentes. También incluye una variedad de convenios que los desarrolladores deberían conocer y utilizar, que se presentará en esta wiki. Angularjs incluye una amplia gama de características que ayudan a construir Aplicaciones de 'una sola página' (SPAs) más rápido y se considera una "Ventanilla única" para la creación de las SPAs. Otro buen aspecto de Angularjs es que fue escrito con la capacidad de testeo.
 
-Usted aprenderá que angularjs es expresivo, fácil de leer, extensible, y rápido para desarrollar. Todas estas cualidades hacer angularjs uno de los mejores marcos de JavaScript para la desarrollo de aplicaciones
-En este refcard, se llega a conocer las partes esenciales de la Angularjs. El refcard también tratará de ayudar a acelerar su proceso de desarrollo cuando se utiliza angularjs.
+Aprenderemos que angularjs es expresivo, fácil de leer, extensible, y rápido para desarrollar. Todas estas cualidades hacer angularjs uno de los mejores frameworks de JavaScript para la desarrollo de aplicaciones
+vamos a conocer las partes esenciales de la Angularjs. 
 
-###AnGulArJS BuIlDInGBlockS
+###AngularJS BuildingBlocks
 
-AngularJS incluye un par de bloques de construncción que debemos entender primero:
+AngularJS incluye un par de bloques de construcción que debemos entender primero:
 
 
 |Version|Implementacion|
@@ -37,7 +37,7 @@ Vamos a explorar cómo algunas de estas partes se relacionan con el patrón de d
 
 ###El modelo
 
-El modelo es la estructura de datos que contiene algunos datos de negocio. Por lo general residirá desde el lado del servidor utilizando una API REST o de un servicio. El modelo se expone a los angularjs vista usando el objeto $scope.
+El modelo es la estructura de datos que contiene algunos datos de negocio. Por lo general residirá desde el lado del servidor utilizando una API REST o de un servicio. El modelo se expone a las vista angularjs  usando el objeto $scope.
 
 ###La vista
 
@@ -45,7 +45,7 @@ La vista es la parte HTML que presenta la estructura de datos y permite a las in
 
 ###El controlador
 
-El controlador realiza toda la lógica de negocio y organiza operaciones. Es responsable de la inicialización de los $scope, puede interactuar con los servicios angularjs, y expone las funciones de la vista con el objeto $scope. El controlador también es responsable de actualizar el modelo basado en vista de las interacciones del usuario.
+El controlador realiza toda la lógica de negocio y organiza operaciones. Es el responsable de la inicialización de los $scope, puede interactuar con los servicios angularjs, y expone las funciones de la vista con el objeto $scope. El controlador también es responsable de actualizar el modelo basado en vista de las interacciones del usuario.
 
 ###Configuracion del Ambiente
 
@@ -70,7 +70,7 @@ Una vez angularjs está instalado en su aplicación web, puede empezar trabajar 
 
 ###La Directiva ng-app
 
-Una de las directivas angularjs más importantes es la directiva ng-app. ng-app bootstraps la aplicación, e instruye angularjs para cargar el módulo principal que se da como el parámetro de directiva. El ejemplo de código siguiente muestra cómo configurar la directiva de aplicación ng al módulo myApp:
+Una de las directivas más importantes es la directiva ng-app. ng-app *bootstrapea* la aplicación e instruye angularjs para cargar el módulo principal que se da como el parámetro de directiva. El ejemplo de código siguiente muestra cómo configurar la directiva de aplicación ng al módulo myApp:
 
 ```html
 <!doctype html>
@@ -87,13 +87,13 @@ Una de las directivas angularjs más importantes es la directiva ng-app. ng-app 
 
 ##Bootstraping
 
-Una vez que el navegador carga una página web y que incluye el guión angularjs junto con la directiva ng-aplicación, angularjs es bootstrapping. Hay dos opciones para bootstrapping:
+Una vez que el navegador carga una página web y que incluye el guión angularjs junto con la directiva ng-aplicación, angularjs es bootstrapeado. Hay dos opciones para bootstrapping:
 
-bootstrap bootstrap automático y manual. Vamos a explorar estas dos opciones:
+bootstrap automático y manual. Vamos a explorar estas dos opciones:
 
 ###Bootstraping automática
 
-Tres cosas principales ocurren cuando angularjs es automáticamente bootstrapping. En primer lugar, angularjs crea un objeto inyector, el cual se utilizará más tarde para la inyección de dependencia. Luego, angularjs crea el alcance de la raíz, que es la raíz de todos los ámbitos de la solicitud. Por último, angularjs compila el Document Object Model (DOM) a partir de la directiva ng-aplicación, la compilación y el procesamiento de todas las directivas y los enlaces que encuentra en la DOM.
+Tres cosas principales ocurren cuando angularjs es automáticamente bootstrapeado. En primer lugar, angularjs crea un objeto inyector, el cual se utilizará más tarde para la inyección de dependencia. Luego, angularjs crea el scope de la raíz, que es la raíz de todos los ámbitos de la solicitud. Por último, angularjs compila el Document Object Model (DOM) a partir de la directiva *ng-aplicación*, la compilación y el procesamiento de todas las directivas y los enlaces que encuentra en la DOM.
 
 El siguiente diagrama muestra el proceso:
 
@@ -101,10 +101,8 @@ El siguiente diagrama muestra el proceso:
 
 ###BootStrapping Manual 
 
-A veces se desea realizar operaciones antes angularjs comienza. Estas operaciones pueden ser configuraciones, recuperar relevante de datos o cualquier otra cosa que pensar. angularjs permite a de arranque manual de la aplicación. Usted tendrá que quitar la directiva ng aplicación del HTML y usar el angular.
-la función de arranque en su lugar. Preste atención, ya que tendrá que declarar sus módulos antes de usarlos en el angular.bootstrap función. Angularjs Manual bootstrapping no es tan común. Ahora que sabemos acerca de cómo iniciar una aplicación angularjs, vamos a explorar el primer bloque de construcción angularjs - módulos.
+A veces se desea realizar operaciones antes de comenzar angularjs. Estas operaciones pueden ser configurables, recuperar relevante de datos o cualquier otra cosa que pensar. angularjs permite arranque manual de la aplicación. Usted tendrá que quitar la directiva ng aplicación del HTML y usar el angular. la función de arranque en su lugar. Preste atención, ya que tendrá que declarar sus módulos antes de usarlos en el angular.bootstrap función. Angularjs Manual bootstrapping no es tan común. Ahora que sabemos acerca de cómo iniciar una aplicación angularjs, vamos a explorar el primer bloque de construcción angularjs - módulos.
 
 ##Modules
 
-Módulos Angularjs  son contenedores lógicos para diferentes partes de Angularjs objetos. Angularjs aplicaciones se crean normalmente con uno o más módulos. Los módulos pueden tener dependencias en otros módulos. Estas dependencias se resuelven automáticamente por Angularjs cuando un módulo se carga en memoria.
-
+Módulos Angularjs  son contenedores lógicos para diferentes partes de objetos Angularjs. Las aplicaciones Angularjs  se crean normalmente con uno o más módulos. Los módulos pueden tener dependencias en otros módulos. Estas dependencias se resuelven automáticamente por Angularjs cuando un módulo se carga en memoria.

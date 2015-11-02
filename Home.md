@@ -60,3 +60,51 @@ Angularjs se pueden descargar desde www.angularjs.org e incluidos en nuestra pá
 Otra opción es instalar angularjs utilizanado el gestor de paquetes favorito y luego incluir la linea de inclusion. Por ejemplo, puede utilizar Bower instalar angularjs utilizando la siguiente sintaxis:
 
 ```
+bower install angular
+```
+
+
+Una tercera opción es para clonar el repositorio de GitHub angular de la semilla. Angular-semilla es un esqueleto de aplicaciones para la web angularjs solicitud.
+
+Una vez angularjs está instalado en su aplicación web, puede empezar trabajar con él
+
+###La Directiva ng-app
+
+Una de las directivas angularjs más importantes es la directiva ng-app. ng-app bootstraps la aplicación, e instruye angularjs para cargar el módulo principal que se da como el parámetro de directiva. El ejemplo de código siguiente muestra cómo configurar la directiva de aplicación ng al módulo myApp:
+
+```html
+<!doctype html>
+<html ng-app=”myApp”>
+<head>
+      <script src=”https://ajax.googleapis.com/ajax/libs/angularjs/1.2.9/angular.min.js”></script>
+</head>
+<body>
+  <div> 
+  </div>
+</body>
+</html>
+```
+
+##Bootstraping
+
+Una vez que el navegador carga una página web y que incluye el guión angularjs junto con la directiva ng-aplicación, angularjs es bootstrapping. Hay dos opciones para bootstrapping:
+
+bootstrap bootstrap automático y manual. Vamos a explorar estas dos opciones:
+
+###Bootstraping automática
+
+Tres cosas principales ocurren cuando angularjs es automáticamente bootstrapping. En primer lugar, angularjs crea un objeto inyector, el cual se utilizará más tarde para la inyección de dependencia. Luego, angularjs crea el alcance de la raíz, que es la raíz de todos los ámbitos de la solicitud. Por último, angularjs compila el Document Object Model (DOM) a partir de la directiva ng-aplicación, la compilación y el procesamiento de todas las directivas y los enlaces que encuentra en la DOM.
+
+El siguiente diagrama muestra el proceso:
+
+![](http://snag.gy/uT4Q0.jpg)
+
+###BootStrapping Manual 
+
+A veces se desea realizar operaciones antes angularjs comienza. Estas operaciones pueden ser configuraciones, recuperar relevante de datos o cualquier otra cosa que pensar. angularjs permite a de arranque manual de la aplicación. Usted tendrá que quitar la directiva ng aplicación del HTML y usar el angular.
+la función de arranque en su lugar. Preste atención, ya que tendrá que declarar sus módulos antes de usarlos en el angular.bootstrap función. Angularjs Manual bootstrapping no es tan común. Ahora que sabemos acerca de cómo iniciar una aplicación angularjs, vamos a explorar el primer bloque de construcción angularjs - módulos.
+
+##Modules
+
+Módulos Angularjs  son contenedores lógicos para diferentes partes de Angularjs objetos. Angularjs aplicaciones se crean normalmente con uno o más módulos. Los módulos pueden tener dependencias en otros módulos. Estas dependencias se resuelven automáticamente por Angularjs cuando un módulo se carga en memoria.
+

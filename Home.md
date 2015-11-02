@@ -10,6 +10,8 @@ En este refcard, se llega a conocer las partes esenciales de la Angularjs. El re
 ###AnGulArJS BuIlDInGBlockS
 
 AngularJS incluye un par de bloques de construncción que debemos entender primero:
+
+
 |Version|Implementacion|
 |---|---|
 |Modules|Contenedores lógicos para diferentes partes de objetos angularjs|
